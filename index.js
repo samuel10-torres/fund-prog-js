@@ -1,3 +1,4 @@
 function calculateTip(billAmount, tipPercentage) {
-  // TODO: implementar lógica
+  return billAmount * (tipPercentage / 100);
 }
+
